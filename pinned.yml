@@ -1,5 +1,8 @@
-# Lista centralizada de repositorios pineados en el perfil de GitHub.
-# Edita este archivo y deja que el workflow `sync-pinned.yml` actualice el perfil por ti.
+# Lista de referencia de los repositorios pineados en el perfil de GitHub.
+# Nota: GitHub eliminó las mutaciones GraphQL pinRepository/unpinRepository,
+# así que los repos pineados ya NO se pueden sincronizar por API.
+# Edita esta lista como registro y gestiona los pines manualmente desde:
+# https://github.com/svg153 (botón "Customize your pins" en el perfil).
 user: svg153
 pinned:
   - svg153/awesome-stars

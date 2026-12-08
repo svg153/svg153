@@ -1,0 +1,10 @@
+# Configuración para poblar automáticamente las secciones dinámicas del README.
+# La actualiza el workflow `.github/workflows/update-readme.yml`.
+repos:
+  owner: svg153
+  top_new: 5          # repositorios más nuevos a mostrar
+  top_active: 5       # repositorios más activos a mostrar
+  active_days: 30     # ventana (en días) para considerar actividad reciente
+  ignore:
+    - svg153
+    - gitbook-example
