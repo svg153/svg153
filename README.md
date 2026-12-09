@@ -88,21 +88,21 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Created |
 | --- | --- | --- |
+| [rebobinado](https://github.com/svg153/rebobinado) | Convierte el chat de tu grupo de WhatsApp en un resumen del año con humor, en historias tipo stories. Skill de Claude Code + lanzador para agentes de terminal. | 08 Dec 2026 |
 | [copilot-canvas-pr-stacked](https://github.com/svg153/copilot-canvas-pr-stacked) | Canvas extension for GitHub Copilot: visual DAG of stacked pull requests — branch dependencies, stack grouping and recommended merge order. | 04 Dec 2026 |
 | [Gramola.link](https://github.com/svg153/Gramola.link) | Karaoke en casa: la tele es el escenario y el móvil es el micro. Funciona en el navegador, con detección de tono, formato UltraStar y hasta 8 jugadores. | 13 Nov 2026 |
 | [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 02 Nov 2026 |
 | [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 13 Oct 2026 |
-| [slidev](https://github.com/svg153/slidev) | Presentation Slides for Developers | 29 Sep 2026 |
 
 **Most active repositories**
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 08 Dec 2026 |
-| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 08 Dec 2026 |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 08 Dec 2026 |
-| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 08 Dec 2026 |
-| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 08 Dec 2026 |
+| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 09 Dec 2026 |
+| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 09 Dec 2026 |
+| [github-stars-contrib-mcp-server](https://github.com/svg153/github-stars-contrib-mcp-server) | _No description_ | 09 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 09 Dec 2026 |
+| [rebobinado](https://github.com/svg153/rebobinado) | Convierte el chat de tu grupo de WhatsApp en un resumen del año con humor, en historias tipo stories. Skill de Claude Code + lanzador para agentes de terminal. | 09 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
