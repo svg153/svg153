@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 09 Dec 2026 |
-| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 09 Dec 2026 |
-| [github-stars-contrib-mcp-server](https://github.com/svg153/github-stars-contrib-mcp-server) | _No description_ | 09 Dec 2026 |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 09 Dec 2026 |
-| [rebobinado](https://github.com/svg153/rebobinado) | Convierte el chat de tu grupo de WhatsApp en un resumen del año con humor, en historias tipo stories. Skill de Claude Code + lanzador para agentes de terminal. | 09 Dec 2026 |
+| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 10 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 10 Dec 2026 |
+| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 10 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 10 Dec 2026 |
+| [github-stars-contrib-mcp-server](https://github.com/svg153/github-stars-contrib-mcp-server) | _No description_ | 10 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
