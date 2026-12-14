@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 13 Dec 2026 |
-| [factory-demo](https://github.com/svg153/factory-demo) | Isolated public demo target for the Canvas Software Factory architecture-driven agentic development pipeline (svg153/canvas-software-factory#453) | 13 Dec 2026 |
+| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 14 Dec 2026 |
+| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 14 Dec 2026 |
+| [Zona-SER-Madrid](https://github.com/svg153/Zona-SER-Madrid) | Mapa con las distintas plazas (verdes, azules, naranjas, ...) de la Zona SER de Madrid | 14 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 14 Dec 2026 |
 | [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 13 Dec 2026 |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 13 Dec 2026 |
-| [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 12 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
