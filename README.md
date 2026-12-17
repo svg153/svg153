@@ -88,21 +88,21 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Created |
 | --- | --- | --- |
+| [mercadona-cli](https://github.com/svg153/mercadona-cli) | A CLI app for agents to be able to use Mercadona in Spain | 17 Dec 2026 |
 | [copilot-marketplace](https://github.com/svg153/copilot-marketplace) | Atlassian Copilot Marketplace | 14 Dec 2026 |
 | [factory-demo](https://github.com/svg153/factory-demo) | Isolated public demo target for the Canvas Software Factory architecture-driven agentic development pipeline (svg153/canvas-software-factory#453) | 13 Dec 2026 |
 | [rebobinado](https://github.com/svg153/rebobinado) | Convierte el chat de tu grupo de WhatsApp en un resumen del año con humor, en historias tipo stories. Skill de Claude Code + lanzador para agentes de terminal. | 08 Dec 2026 |
 | [copilot-canvas-pr-stacked](https://github.com/svg153/copilot-canvas-pr-stacked) | Canvas extension for GitHub Copilot: visual DAG of stacked pull requests — branch dependencies, stack grouping and recommended merge order. | 04 Dec 2026 |
-| [Gramola.link](https://github.com/svg153/Gramola.link) | Karaoke en casa: la tele es el escenario y el móvil es el micro. Funciona en el navegador, con detección de tono, formato UltraStar y hasta 8 jugadores. | 13 Nov 2026 |
 
 **Most active repositories**
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [reclaimit](https://github.com/svg153/reclaimit) | Portable Go CLI/TUI for reclaimable disk space analysis on developer workstations | 16 Dec 2026 |
-| [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 16 Dec 2026 |
-| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 16 Dec 2026 |
-| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 16 Dec 2026 |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 16 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 17 Dec 2026 |
+| [web](https://github.com/svg153/web) | _No description_ | 17 Dec 2026 |
+| [svg153.github.io](https://github.com/svg153/svg153.github.io) | _No description_ | 17 Dec 2026 |
+| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 17 Dec 2026 |
+| [mercadona-cli](https://github.com/svg153/mercadona-cli) | A CLI app for agents to be able to use Mercadona in Spain | 17 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
