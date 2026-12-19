@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [Zona-SER-Madrid](https://github.com/svg153/Zona-SER-Madrid) | Mapa con las distintas plazas (verdes, azules, naranjas, ...) de la Zona SER de Madrid | 18 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 19 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 18 Dec 2026 |
 | [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 18 Dec 2026 |
+| [Zona-SER-Madrid](https://github.com/svg153/Zona-SER-Madrid) | Mapa con las distintas plazas (verdes, azules, naranjas, ...) de la Zona SER de Madrid | 18 Dec 2026 |
 | [web](https://github.com/svg153/web) | _No description_ | 18 Dec 2026 |
-| [svg153.github.io](https://github.com/svg153/svg153.github.io) | _No description_ | 18 Dec 2026 |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 18 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
