@@ -31,7 +31,7 @@ My current focus includes:
 - ☁️ **Cloud native, containers and infrastructure automation**
 - 📈 **Engineering productivity and Developer Experience**
 
-I care less about isolated AI demos and more about what happens when they meet real engineering organisations: **architecture, adoption, governance, security, cost and operability**. My previous experience includes Platform Engineering at Lunik; this remains part of my background, not my current employer.
+I care less about isolated AI demos and more about what happens when they meet real engineering organisations: **architecture, adoption, governance, security, cost and operability**. My previous experience includes Platform Engineering, Cloud Engineer, SRE, Software Engineering, and Software Research.
 
 ## 🚀 Selected projects
 
