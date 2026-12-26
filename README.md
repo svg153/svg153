@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 25 Dec 2026 |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 24 Dec 2026 |
-| [canvas-software-factory](https://github.com/svg153/canvas-software-factory) | GitHub Copilot App plugin: Software Factory canvas + runner + skill (press Play, iterate the repo) | 24 Dec 2026 |
-| [projections](https://github.com/svg153/projections) | Review code changes (without reviewing code) | 23 Dec 2026 |
-| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 23 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 26 Dec 2026 |
+| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 26 Dec 2026 |
+| [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 26 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 26 Dec 2026 |
+| [github-stars-contrib-mcp-server](https://github.com/svg153/github-stars-contrib-mcp-server) | _No description_ | 25 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
