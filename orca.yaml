@@ -1,0 +1,6 @@
+# Orca workspace configuration for svg153/svg153.
+# Perfil README de GitHub: sin dependencias de build.
+defaultTabs:
+  - title: Agent
+  - title: Git status
+    command: git status --short
