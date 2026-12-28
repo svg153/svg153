@@ -88,21 +88,21 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Created |
 | --- | --- | --- |
-| [projections](https://github.com/svg153/projections) | Review code changes (without reviewing code) | 22 Dec 2026 |
-| [Improved-Shopping-List](https://github.com/svg153/Improved-Shopping-List) | Home Assistant integration with a native shopping-list panel for existing todo entities. | 17 Dec 2026 |
-| [mercadona-cli](https://github.com/svg153/mercadona-cli) | A CLI app for agents to be able to use Mercadona in Spain | 17 Dec 2026 |
-| [copilot-marketplace](https://github.com/svg153/copilot-marketplace) | Atlassian Copilot Marketplace | 14 Dec 2026 |
-| [factory-demo](https://github.com/svg153/factory-demo) | Isolated public demo target for the Canvas Software Factory architecture-driven agentic development pipeline (svg153/canvas-software-factory#453) | 13 Dec 2026 |
+| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Orca plugin: créditos y consumo de NaN Builders en la barra de estado, con panel por modelo, alertas de umbral y límites por modelo | 28 Dec 2026 |
+| [treadmill-mcp](https://github.com/svg153/treadmill-mcp) | MCP server exposing read-only treadmill status and safe pause/stop tools | 27 Dec 2026 |
+| [treadmill-dashboard](https://github.com/svg153/treadmill-dashboard) | Local treadmill session dashboard, statistics and safe controls backed by Home Assistant | 27 Dec 2026 |
+| [ha-toputure-tp6](https://github.com/svg153/ha-toputure-tp6) | Home Assistant integration for Toputure TP6 treadmills (FitShow + FTMS) | 27 Dec 2026 |
+| [fitshow-treadmill](https://github.com/svg153/fitshow-treadmill) | Async Python library and CLI for FitShow/FTMS treadmills (Toputure TP6) | 27 Dec 2026 |
 
 **Most active repositories**
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [projections](https://github.com/svg153/projections) | Review code changes (without reviewing code) | 27 Dec 2026 |
-| [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 27 Dec 2026 |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 27 Dec 2026 |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 26 Dec 2026 |
-| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 26 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 28 Dec 2026 |
+| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 28 Dec 2026 |
+| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Orca plugin: créditos y consumo de NaN Builders en la barra de estado, con panel por modelo, alertas de umbral y límites por modelo | 28 Dec 2026 |
+| [projections](https://github.com/svg153/projections) | Review code changes (without reviewing code) | 28 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 28 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
