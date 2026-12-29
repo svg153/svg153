@@ -88,7 +88,7 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Created |
 | --- | --- | --- |
-| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Orca plugin: créditos y consumo de NaN Builders en la barra de estado, con panel por modelo, alertas de umbral y límites por modelo | 28 Dec 2026 |
+| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Unofficial community plugin for Orca: NaN Builders credits, usage and model intelligence — dashboard, alerts, recommender and use-case subagents | 28 Dec 2026 |
 | [treadmill-mcp](https://github.com/svg153/treadmill-mcp) | MCP server exposing read-only treadmill status and safe pause/stop tools | 27 Dec 2026 |
 | [treadmill-dashboard](https://github.com/svg153/treadmill-dashboard) | Local treadmill session dashboard, statistics and safe controls backed by Home Assistant | 27 Dec 2026 |
 | [ha-toputure-tp6](https://github.com/svg153/ha-toputure-tp6) | Home Assistant integration for Toputure TP6 treadmills (FitShow + FTMS) | 27 Dec 2026 |
@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 28 Dec 2026 |
-| [copilot-model-router](https://github.com/svg153/copilot-model-router) | Canvas extension for the GitHub Copilot desktop app: pin a model per task role (premium plans, cheap executes, a third verifies) and stop bulk work from escalating to premium via Auto. | 28 Dec 2026 |
-| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Orca plugin: créditos y consumo de NaN Builders en la barra de estado, con panel por modelo, alertas de umbral y límites por modelo | 28 Dec 2026 |
-| [projections](https://github.com/svg153/projections) | Review code changes (without reviewing code) | 28 Dec 2026 |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 28 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 29 Dec 2026 |
+| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 29 Dec 2026 |
+| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Unofficial community plugin for Orca: NaN Builders credits, usage and model intelligence — dashboard, alerts, recommender and use-case subagents | 29 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 29 Dec 2026 |
+| [blog](https://github.com/svg153/blog) | https://svg153.github.io/blog | 28 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
