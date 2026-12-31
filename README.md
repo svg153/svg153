@@ -98,11 +98,11 @@ I regularly share what I'm learning about **GitHub, AI-assisted development, Cop
 
 | Repository | Description | Last activity |
 | --- | --- | --- |
-| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 30 Dec 2026 |
-| [skills](https://github.com/svg153/skills) | Centralized agent skills library with origin tracking and upstream sync | 30 Dec 2026 |
-| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 30 Dec 2026 |
-| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 29 Dec 2026 |
-| [orca-plugin-nan-usage](https://github.com/svg153/orca-plugin-nan-usage) | Unofficial community plugin for Orca: NaN Builders credits, usage and model intelligence — dashboard, alerts, recommender and use-case subagents | 29 Dec 2026 |
+| [awesome-stars](https://github.com/svg153/awesome-stars) | _No description_ | 31 Dec 2026 |
+| [nan-vscode](https://github.com/svg153/nan-vscode) | Community-maintained VS Code language model provider for NaN Builders Chat and Agent mode. | 31 Dec 2026 |
+| [slidev-archify-explorer](https://github.com/svg153/slidev-archify-explorer) | Explore Archify diagrams interactively from Slidev presentations, with PDF-safe static slides. | 30 Dec 2026 |
+| [ha-toputure-tp6](https://github.com/svg153/ha-toputure-tp6) | Home Assistant integration for Toputure TP6 treadmills (FitShow + FTMS) | 30 Dec 2026 |
+| [fitshow-treadmill](https://github.com/svg153/fitshow-treadmill) | Async Python library and CLI for FitShow/FTMS treadmills (Toputure TP6) | 30 Dec 2026 |
 
 <!-- REPO_SECTION_END -->
 
